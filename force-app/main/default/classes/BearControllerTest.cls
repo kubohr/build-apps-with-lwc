@@ -20,7 +20,7 @@ private class BearControllerTest {
             bears.add(new Bear__c(
                 Name = 'Alpha' + String.valueOf(i),
                 Age__c = 1 + Math.mod(i, 10),
-                Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
+                //Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
             ));
