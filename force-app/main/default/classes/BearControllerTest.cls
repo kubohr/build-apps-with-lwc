@@ -12,6 +12,13 @@ private class BearControllerTest {
 
     @TestSetup
     static void setupData() {
+
+        Contact cnt = new Contact();
+                cnt.FirstName = 'ContactA';
+                cnt.LastName = 'ContactA';
+                cnt.Phone = '1234567890';
+                cnt.Email = 'contactA@example.com';
+        insert cnt;
         // Create 60 Bear__c records with controlled naming for LIKE tests and ordering tests.
         // Alpha1..Alpha25, Beta1..Beta25, Other1..Other10
         List<Bear__c> bears = new List<Bear__c>();
@@ -20,6 +27,7 @@ private class BearControllerTest {
             bears.add(new Bear__c(
                 Name = 'Alpha' + String.valueOf(i),
                 //Age__c = 1 + Math.mod(i, 10),
+                Supervisor__c = cnt.id
                 Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
@@ -30,6 +38,7 @@ private class BearControllerTest {
             bears.add(new Bear__c(
                 Name = 'Beta' + String.valueOf(i),
                 //Age__c = 1 + Math.mod(i, 10),
+                Supervisor__c = cnt.id
                 Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
@@ -40,6 +49,7 @@ private class BearControllerTest {
             bears.add(new Bear__c(
                 Name = 'Other' + String.valueOf(i),
                 //Age__c = 1 + Math.mod(i, 10),
+                Supervisor__c = cnt.id
                 Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
