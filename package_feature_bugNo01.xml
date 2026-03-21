@@ -5,5 +5,10 @@
         <members>BearController</members>
         <name>ApexClass</name>
     </types>
+    <types>
+        <members>*</members>
+        <members>BearControllerTest</members>
+        <name>ApexClass</name>
+    </types>
     <version>55.0</version>
 </Package>
