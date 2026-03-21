@@ -1,4 +1,5 @@
 public with sharing class BearController {
+    //Gitの変更テスト
     @AuraEnabled(cacheable=true scope='global')
     public static Bear__c[] getAllBears() {
         return [
