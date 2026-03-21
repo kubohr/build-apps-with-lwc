@@ -19,8 +19,8 @@ private class BearControllerTest {
         for (Integer i = 1; i <= 25; i++) {
             bears.add(new Bear__c(
                 Name = 'Alpha' + String.valueOf(i),
-                Age__c = 1 + Math.mod(i, 10),
-                //Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
+                //Age__c = 1 + Math.mod(i, 10),
+                Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
             ));
@@ -29,8 +29,8 @@ private class BearControllerTest {
         for (Integer i = 1; i <= 25; i++) {
             bears.add(new Bear__c(
                 Name = 'Beta' + String.valueOf(i),
-                Age__c = 1 + Math.mod(i, 10),
-                //Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
+                //Age__c = 1 + Math.mod(i, 10),
+                Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
             ));
@@ -39,8 +39,8 @@ private class BearControllerTest {
         for (Integer i = 1; i <= 10; i++) {
             bears.add(new Bear__c(
                 Name = 'Other' + String.valueOf(i),
-                Age__c = 1 + Math.mod(i, 10),
-                //Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
+                //Age__c = 1 + Math.mod(i, 10),
+                Sex__c = (Math.mod(i, 2) == 0 ? 'Male' : 'Female'),
                 Height__c = 100 + i,
                 Weight__c = 200 + i
             ));
